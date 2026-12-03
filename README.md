@@ -1,6 +1,6 @@
 ![Exploring together: a notebook and pencil on a warm background](assets/notebook.svg)
 
-👋 Hi! I'm an engineering undergraduate in a weapons-related program at a university in Anhui. I'm interested in physics, mathematics, and chemistry, and I'd like to explore these subjects with others.
+👋 Hi! I'm a university student. I'm interested in physics, mathematics, and chemistry, and I'd like to explore these subjects with others.
 
 ### 📚 Projects
 
@@ -10,7 +10,7 @@
 
 ---
 
-你好，我是安徽一所高校的普通兵器类工科生，对物理、数学和化学感兴趣，希望和大家一起探索这些问题。
+你好，我是一名大学生，对物理、数学和化学感兴趣，希望和大家一起探索这些问题。
 
 ### 项目
 
