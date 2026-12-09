@@ -1,6 +1,6 @@
 ![Exploring together: a notebook and pencil on a warm background](assets/notebook.svg)
 
-👋 Hi! I'm a university student. I'm interested in physics, mathematics, and chemistry, and I'd like to explore these subjects with others.
+👋 Hi! I'm a university student from Anhui Province, China. My main interests are physics, mathematics, and chemistry. I'm using AI to work on some problems in these fields, and I'd love to discuss, learn, and explore together!
 
 ![Warm-toned sketches of a wave, a molecule, a circle packing, and an orbit](assets/research-motifs.svg)
 
@@ -25,7 +25,7 @@ Other projects: [Quantum focusing (G6)](https://github.com/HandsomeSteven666/fou
 
 ---
 
-你好，我是一名大学生，对物理、数学和化学感兴趣，希望和大家一起探索这些问题。
+你好，我是一名来自中国安徽省的大学生，兴趣集中于物理、数学、化学，正在使用AI解决一些问题，欢迎同大家一起讨论、学习和探索！
 
 ## 研究项目
 
