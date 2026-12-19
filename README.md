@@ -19,7 +19,7 @@
 - [Slater's 1-skew Gray code conjecture](https://github.com/HandsomeSteven666/slater-1-skew-gray-code-counterexample) · A verifiable nine-dimensional counterexample to the noncyclic conjecture.
 
 ### 🪐 Celestial mechanics
-- **Co-orbital regular-polygon conjecture** · Equal masses in the planar limiting model. Materials are not public.
+- **[Co-orbital regular-polygon conjecture](https://github.com/HandsomeSteven666/coorbital-polygon-uniqueness)** · Working proof and exact computational certificates for the planar equal-mass limiting model (N ≥ 9).
 
 Other projects: [Quantum focusing (G6)](https://github.com/HandsomeSteven666/four-dimensional-quantum-focusing-audit) · [Hartree–Fock kinetic-energy inequality](https://github.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample)
 
@@ -42,6 +42,6 @@ Other projects: [Quantum focusing (G6)](https://github.com/HandsomeSteven666/fou
 - [Slater 1-skew 格雷码猜想](https://github.com/HandsomeSteven666/slater-1-skew-gray-code-counterexample) · 非循环版本的九维反例，可运行程序核验。
 
 ### 🪐 天体力学
-- **多卫星共轨正多边形猜想** · 平面等质量共轨极限模型，材料暂未公开。
+- **[多卫星共轨正多边形猜想](https://github.com/HandsomeSteven666/coorbital-polygon-uniqueness)** · 平面等质量共轨极限模型（N ≥ 9）的证明工作稿与精确计算证书。
 
 其他项目：[量子聚焦猜想（G6）](https://github.com/HandsomeSteven666/four-dimensional-quantum-focusing-audit) · [Hartree–Fock 动能不等式](https://github.com/HandsomeSteven666/hartree-fock-kinetic-energy-counterexample)
